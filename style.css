@@ -770,3 +770,145 @@ h2 em,
     transition-duration: .01ms !important;
   }
 }
+
+
+/* STACKING GALLERY */
+
+.stack-gallery {
+  position: relative;
+  padding-top: 20px;
+}
+
+.stack-card {
+  position: sticky;
+  top: 100px;
+  height: 650px;
+  margin-bottom: 35px;
+  transform-origin: center top;
+}
+
+.stack-card:nth-child(1) {
+  z-index: 1;
+}
+
+.stack-card:nth-child(2) {
+  z-index: 2;
+}
+
+.stack-card:nth-child(3) {
+  z-index: 3;
+}
+
+.stack-card:nth-child(4) {
+  z-index: 4;
+}
+
+.stack-card-inner {
+  height: 100%;
+  padding: 20px;
+  background: #f3f0e9;
+  border: 1px solid #d9d4ca;
+  display: grid;
+  grid-template-columns: 1.5fr .5fr;
+  gap: 35px;
+  box-shadow: 0 -10px 35px rgba(41, 39, 34, .04);
+  will-change: transform;
+}
+
+.stack-image {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #9c8977,
+    #d5c3ae,
+    #756b61
+  );
+}
+
+.stack-index {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  z-index: 2;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.stack-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px 10px 30px 0;
+  position: relative;
+}
+
+.stack-category {
+  color: var(--accent);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.stack-info h3 {
+  font-family: var(--serif);
+  font-size: clamp(26px, 3vw, 42px);
+  font-weight: 400;
+  margin-top: 20px;
+  line-height: 1.15;
+}
+
+.stack-info p {
+  margin-top: 12px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.stack-number {
+  position: absolute;
+  top: 15px;
+  right: 10px;
+  font-family: var(--serif);
+  font-size: 55px;
+  color: rgba(41, 39, 34, .12);
+}
+
+@media (max-width: 650px) {
+  .stack-card {
+    top: 85px;
+    height: 570px;
+    margin-bottom: 25px;
+  }
+
+  .stack-card-inner {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+    gap: 15px;
+    padding: 12px;
+  }
+
+  .stack-image {
+    min-height: 0;
+  }
+
+  .stack-info {
+    padding: 5px 5px 12px;
+    min-height: 100px;
+  }
+
+  .stack-info h3 {
+    font-size: 25px;
+    margin-top: 8px;
+  }
+
+  .stack-info p {
+    margin-top: 5px;
+  }
+
+  .stack-number {
+    font-size: 35px;
+    top: 0;
+  }
+}
+
