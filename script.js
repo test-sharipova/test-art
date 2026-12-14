@@ -104,6 +104,29 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
 
+// STACKING CARDS ANIMATION
+
+const stackCards = gsap.utils.toArray(".stack-card");
+
+stackCards.forEach((card, index) => {
+
+  if (index === stackCards.length - 1) return;
+
+  gsap.to(card.querySelector(".stack-card-inner"), {
+    scale: 0.9,
+    opacity: 0.65,
+    ease: "none",
+
+    scrollTrigger: {
+      trigger: stackCards[index + 1],
+      start: "top bottom",
+      end: "top 100px",
+      scrub: true
+    }
+  });
+
+});
+
     // Анимация галереи
 
     gsap.utils.toArray(".gallery-item").forEach((item, index) => {
