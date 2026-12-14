@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Авторское портфолио художника. Живопись, искусство и выставки.">
+  <title>Artist — Contemporary Art</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="loader">
+    <span>ARTIST PORTFOLIO</span>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">ART<span>.</span></a>
+
+    <nav class="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#works">Работы</a>
+      <a href="#exhibitions">Выставки</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a href="#contacts" class="header-link">Сотрудничество ↗</a>
+
+    <button class="menu-toggle" aria-label="Открыть меню">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- 01. HERO -->
+    <section class="hero">
+      <div class="hero-top">
+        <span class="eyebrow">ХУДОЖНИК / ARTIST</span>
+        <span class="eyebrow">МОСКВА · РОССИЯ</span>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-title-wrap">
+          <h1 class="hero-title">
+            Искусство<br>
+            <em>чувствовать.</em>
+          </h1>
+          <p class="hero-description">
+            Исследую красоту несовершенства,<br>
+            эмоции и тонкие грани реальности<br>
+            через язык живописи.
+          </p>
+        </div>
+
+        <div class="hero-art artwork"
+             data-image="images/hero.jpg"
+             role="img"
+             aria-label="Главная работа художника">
+          <span class="image-note">01 / MAIN ARTWORK</span>
+          <span class="placeholder-text">YOUR ARTWORK HERE</span>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>АВТОРСКОЕ ПОРТФОЛИО · 2026</span>
+        <a href="#about" class="scroll-link">
+          ЛИСТАЙТЕ ВНИЗ <span>↓</span>
+        </a>
+        <span>01 — 06</span>
+      </div>
+    </section>
+
+    <!-- 02. ABOUT -->
+    <section class="about section" id="about">
+      <div class="section-top">
+        <span class="section-number">01 / ABOUT</span>
+        <span class="section-caption">НЕМНОГО ОБО МНЕ</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo artwork"
+             data-image="images/artist.jpg"
+             role="img"
+             aria-label="Фотография художника">
+          <span class="placeholder-text">YOUR PHOTO HERE</span>
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">ПРИВЕТ, Я ХУДОЖНИК</span>
+          <h2>Создаю миры,<br>в которых <em>чувствуют.</em></h2>
+
+          <p class="about-text">
+            Для меня живопись — это способ говорить о том,
+            что невозможно выразить словами. Через цвет,
+            фактуру и форму я исследую эмоции, воспоминания
+            и красоту повседневных моментов.
+          </p>
+
+          <p class="about-text">
+            В своих работах соединяю интуитивный подход
+            с вниманием к деталям. Каждое полотно —
+            отдельная история, приглашение остановиться
+            и посмотреть на мир немного иначе.
+          </p>
+
+          <div class="about-signature">Artist Name</div>
+
+          <a href="#contacts" class="text-link">СВЯЗАТЬСЯ СО МНОЙ ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. WORKS -->
+    <section class="works section" id="works">
+      <div class="section-top">
+        <span class="section-number">02 / SELECTED WORKS</span>
+        <span class="section-caption">ИЗБРАННОЕ</span>
+      </div>
+
+      <div class="works-heading">
+        <h2>Мои <em>работы.</em></h2>
+        <p>Подборка произведений,<br>созданных в разные периоды.</p>
+      </div>
+
+      <div class="gallery">
+        <article class="gallery-item gallery-item-large">
+          <div class="gallery-image artwork"
+               data-image="images/work-01.jpg">
+            <span class="placeholder-text">ARTWORK 01</span>
+          </div>
+          <div class="gallery-info">
+            <div>
+              <h3>Тишина внутри</h3>
+              <span>Холст, масло · 2025</span>
+            </div>
+            <span class="work-number">01</span>
+          </div>
+        </article>
+
+        <article class="gallery-item gallery-item-small">
+          <div class="gallery-image artwork"
+               data-image="images/work-02.jpg">
+            <span class="placeholder-text">ARTWORK 02</span>
+          </div>
+          <div class="gallery-info">
+            <div>
+              <h3>Точка равновесия</h3>
+              <span>Холст, акрил · 2025</span>
+            </div>
+            <span class="work-number">02</span>
+          </div>
+        </article>
+
+        <article class="gallery-item gallery-item-small">
+          <div class="gallery-image artwork"
+               data-image="images/work-03.jpg">
+            <span class="placeholder-text">ARTWORK 03</span>
+          </div>
+          <div class="gallery-info">
+            <div>
+              <h3>Между нами</h3>
+              <span>Холст, масло · 2024</span>
+            </div>
+            <span class="work-number">03</span>
+          </div>
+        </article>
+
+        <article class="gallery-item gallery-item-large">
+          <div class="gallery-image artwork"
+               data-image="images/work-04.jpg">
+            <span class="placeholder-text">ARTWORK 04</span>
+          </div>
+          <div class="gallery-info">
+            <div>
+              <h3>Внутренний сад</h3>
+              <span>Холст, смешанная техника · 2024</span>
+            </div>
+            <span class="work-number">04</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="gallery-footer">
+        <span>БОЛЬШЕ РАБОТ — В СОЦИАЛЬНЫХ СЕТЯХ</span>
+        <a href="#contacts" class="text-link">ЗАПРОСИТЬ ПОРТФОЛИО ↗</a>
+      </div>
+    </section>
+
+    <!-- 04. PHILOSOPHY -->
+    <section class="philosophy section">
+      <div class="philosophy-bg artwork"
+           data-image="images/philosophy.jpg">
+        <span class="placeholder-text">BACKGROUND ARTWORK</span>
+      </div>
+
+      <div class="philosophy-content">
+        <span class="eyebrow">МОЯ ФИЛОСОФИЯ</span>
+        <h2>
+          «Искусство начинается<br>
+          там, где заканчиваются<br>
+          <em>обычные слова.</em>»
+        </h2>
+        <span class="philosophy-author">— ARTIST NAME</span>
+      </div>
+    </section>
+
+    <!-- 05. EXHIBITIONS -->
+    <section class="exhibitions section" id="exhibitions">
+      <div class="section-top">
+        <span class="section-number">03 / EXPERIENCE</span>
+        <span class="section-caption">ПУТЬ И ПРАКТИКА</span>
+      </div>
+
+      <h2>Выставки и <em>события.</em></h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-year">2026</span>
+          <div class="timeline-content">
+            <h3>Новые формы</h3>
+            <p>Персональная выставка · Галерея современного искусства</p>
+          </div>
+          <span class="timeline-arrow">↗</span>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-year">2025</span>
+          <div class="timeline-content">
+            <h3>Пространство чувств</h3>
+            <p>Групповая выставка · Арт-пространство</p>
+          </div>
+          <span class="timeline-arrow">↗</span>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-year">2024</span>
+          <div class="timeline-content">
+            <h3>За пределами формы</h3>
+            <p>Участие в международном арт-проекте</p>
+          </div>
+          <span class="timeline-arrow">↗</span>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-year">2023</span>
+          <div class="timeline-content">
+            <h3>Первое пространство</h3>
+            <p>Дебютная персональная выставка</p>
+          </div>
+          <span class="timeline-arrow">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CONTACTS -->
+    <section class="contacts section" id="contacts">
+      <div class="section-top">
+        <span class="section-number">04 / CONTACT</span>
+        <span class="section-caption">БУДЕМ НА СВЯЗИ</span>
+      </div>
+
+      <div class="contacts-content">
+        <div>
+          <span class="eyebrow">ОТКРЫТА К СОТРУДНИЧЕСТВУ</span>
+          <h2>Давайте создадим<br><em>что-то особенное.</em></h2>
+        </div>
+
+        <div class="contacts-right">
+          <p>
+            По вопросам приобретения работ,
+            сотрудничества, выставок и арт-проектов
+            напишите мне.
+          </p>
+
+          <a href="mailto:hello@artist.com" class="email-link">
+            hello@artist.com ↗
+          </a>
+
+          <div class="social-links">
+            <a href="#" target="_blank">INSTAGRAM ↗</a>
+            <a href="#" target="_blank">PINTEREST ↗</a>
+            <a href="#" target="_blank">TELEGRAM ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contacts-bottom">
+        <span class="contact-big">LET'S CREATE.</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">ART<span>.</span></a>
+    <span>© 2026 ARTIST PORTFOLIO</span>
+    <a href="#">НАВЕРХ ↑</a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
